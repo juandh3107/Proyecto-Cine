@@ -90,9 +90,9 @@ CREATE TABLE `usuarios` (
 
 INSERT INTO `usuarios` (`id`, `nombre`, `apellido`, `usuario`, `clave`, `fecha_nacimiento`, `telefono`) VALUES
 (3, 'Edgar', 'Jimenez', 'ejimenez62', '$2y$10$MGrSGHxU.cR3WRrPWH.4yus0MBv7eVKl4ulmJY0Uy.za3ttJAgfvi', '2025-07-03', '1425477575'),
-(4, 'Juan', 'Poronga', 'Juanporonga123', '$2y$10$iwIKKgJJ7grw64qkDbjNN.pTaqvI5hfoIJwQX9kDnIxY1JfA2IBRG', '2007-07-31', '4125789630'),
-(5, 'Miguel', 'Love', 'mlovera', '$2y$10$YdSvtlC9hetKS7VKSyLmFeYFsOlvuddL00JoCtIqB.xk0VoF6v4Ce', '2025-04-30', '1245678954'),
-(6, 'leshe', 'marchan', 'milka231', '$2y$10$5v0nV3tBTGJjlLfm3PcY6uUsYTMTTPARQ.Zp8hC7egQsprMR5ocky', '2025-07-16', '4125763052');
+(4, 'Carlos', 'Mendoza', 'cmendoza_dev', '$2y$10$iwIKKgJJ7grw64qkDbjNN.pTaqvI5hfoIJwQX9kDnIxY1JfA2IBRG', '2004-07-31', '4125789630'),
+(5, 'Miguel', 'Lovera', 'mlovera', '$2y$10$YdSvtlC9hetKS7VKSyLmFeYFsOlvuddL00JoCtIqB.xk0VoF6v4Ce', '2025-04-30', '1245678954'),
+(6, 'Lucia', 'Fernandez', 'lfernandez', '$2y$10$5v0nV3tBTGJjlLfm3PcY6uUsYTMTTPARQ.Zp8hC7egQsprMR5ocky', '2025-07-16', '4125763052');
 
 --
 -- Índices para tablas volcadas
